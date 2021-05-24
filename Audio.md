@@ -1,14 +1,16 @@
 ## [AudioManager](https://github.com/tratteo/com.tratteo.gibframe/blob/main/Runtime/Scripts/Audio/AudioManager.cs)
 ### Properties
 - `public bool SoundActive { get; private set }`     
-Is the sound currently active
+Is the sound currently active   
+
 - `public bool MusicActive{ get; private set }`     
 Is the music currently active
 
 ### Methods
 
 - `public void PlaySound(string name)`   
-Play the specified sound
+Play the specified sound   
+
 - `public void StopSound(string name)`   
 Stop the specified sound
 - `public bool IsSoundPlaying(string name)`   
