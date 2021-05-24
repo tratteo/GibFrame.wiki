@@ -24,6 +24,8 @@ Forget all the modules
 - `public bool IsValidMemory(MemoryModule module)`   
 Whether the specified module still has a valid object
 
+----- 
+
 ## [MemoryModule](https://github.com/tratteo/com.tratteo.gibframe/blob/main/Runtime/Scripts/AI/MemoryModule.cs)
 ### Constructors
 - `public MemoryModule(object memory, float remembranceTime)`
