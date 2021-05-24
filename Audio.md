@@ -1,10 +1,7 @@
 ## [AudioManager](https://github.com/tratteo/com.tratteo.gibframe/blob/main/Runtime/Scripts/Audio/AudioManager.cs)
 ### Properties
-- `public bool SoundActive { get; private set }`     
-Is the sound currently active   
-
-- `public bool MusicActive{ get; private set }`     
-Is the music currently active
+- `public static AudioManager Instance { get; private set }`     
+The singleton instance of the AudioManager   
 
 ### Methods
 
@@ -17,12 +14,10 @@ Stop the specified sound
 Is the specified sound currently playing
 - `public void SmoothOutSound(string name, float duration)`   
 Smooth-out the specified sound
-- `public void SmoothOutSound(string name, float duration)`   
+- `public void SmoothInSound(string name, float duration)`   
 Smooth-in the specified sound
 - `public void ChangeSoundsVolume(float volume)`   
 Change the volume of all sounds
-- `public void ToggleSounds(bool active)`   
-Toggle the state of all sounds
 - `public void PlayMusic(string name)`   
 Play the specified music
 - `public void StopMusic(string name)`   
@@ -35,5 +30,3 @@ Smooth-out the specified music
 Smooth-in the specified music
 - `public void ChangeMusicVolume(float volume)`   
 Change the volume of all musics
-- `public void ToggleMusic(bool active)`   
-Toggle the state of all musics
