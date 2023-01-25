@@ -1,4 +1,4 @@
-**AudioManager**    
+### AudioManager   
 _Component_    
 The main manager to handle audio related functionalities:
 - Sounds
@@ -6,7 +6,5 @@ The main manager to handle audio related functionalities:
 - Volumes
 - Audio state
 
------
-
-**Sound**   
+### Sound
 Represents a single sound/music instance.
