@@ -7,3 +7,4 @@ Namespaces
 - [Plugins](https://github.com/tratteo/GibFrame/wiki/Plugins)
 - [SaveSystem](https://github.com/tratteo/GibFrame/wiki/SaveSystem)
 - [Systems](https://github.com/tratteo/GibFrame/wiki/Systems)
+- [UI](https://github.com/tratteo/GibFrame/wiki/UI)
