@@ -4,7 +4,6 @@ Namespaces
 - [GibFrame](https://github.com/tratteo/com.tratteo.gibframe/wiki/GibFrame)
 - [AI](https://github.com/tratteo/com.tratteo.gibframe/wiki/AI)
 - [Audio](https://github.com/tratteo/com.tratteo.gibframe/wiki/Audio)
-- [ObjectPooling](https://github.com/tratteo/com.tratteo.gibframe/wiki/ObjectPooling)
 - [Performance](https://github.com/tratteo/com.tratteo.gibframe/wiki/Performance)
 - [Plugins](https://github.com/tratteo/com.tratteo.gibframe/wiki/Plugins)
 - [SaveSystem](https://github.com/tratteo/com.tratteo.gibframe/wiki/SaveSystem)
