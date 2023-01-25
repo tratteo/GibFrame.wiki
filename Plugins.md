@@ -1,4 +1,4 @@
-**Vibrator**   
+### Vibrator  
 A native plugin for Android that handles device vibration.   
 It is required to add to the manifest file:
 ```xml
